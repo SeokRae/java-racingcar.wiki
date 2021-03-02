@@ -13,6 +13,12 @@
 - 코드 리뷰 git flow 학습
 - PR 테스트
 
+- git commit 메시지 양식에 맞춰서 작성하기
+https://gist.github.com/stephenparish/9941e89d80e2bc58a153
+- 요구사항에 더 맞출 수 있도록 하기
+- @DisplayName 만으로도 충분한 설명이 가능하도록 작성하기 (주석 불필요)
+
+
 ### 2. 문자열 계산기
 ### 3. 자동차 경주
 ### 4. 자동차 경주 (우승자)
